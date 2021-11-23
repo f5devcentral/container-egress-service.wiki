@@ -1,1 +1,0 @@
-[Kube-ovn](https://github.com/kubeovn/kube-ovn/wiki)
