@@ -74,4 +74,4 @@ Partial functions will evolve along with version iterations
 
 **Next step:**
 
-[Understanding CES installation](./2.Installation)
+[Understanding CES installation](./EN_CES Installation)

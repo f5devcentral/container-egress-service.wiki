@@ -1,0 +1,64 @@
+1. Download the installation script
+
+   ```
+   wget https://raw.githubusercontent.com/f5devcentral/container-egress-service/main/installation/install.sh	
+   ```
+
+2. Edit the `install.sh`script, edit the following variable values according to the actual environment
+
+   ```
+   BIGIP_URL=${BIGIP_URL:-192.168.50.254}        # IP address of Big-IP server. CES pod will connect this IP.
+   BIGIP_USERNAME=${BIGIP_USERNAME:-admin}       # BigIP username
+   BIGIP_PASSWORD=${BIGIP_PASSWORD:-yourpassword} # BigIP password
+   BIGIP_INSECURE=${BIGIP_INSECURE:-true} 				# ignore Big-IP TLS error
+   
+   K8S_NAMESPACE=${K8S_NAMESPACE:-kube-system}   # namespace in which the controller will be deployed. This ns
+   																							# also will be for global policy
+   ```
+
+3. In the actual environment deployment, you also need to edit `[Step 4]`the relevant settings in the script . The parameter setting of this part will be introduced in a special chapter.
+
+   However, if you only do a function evaluation, you can keep the installation script as it is.
+
+4. Execute the script to install:
+
+   `bash install.sh`
+
+## verify
+
+1. Confirm that there are no errors during the execution of the script.
+
+2. Check the following:
+
+   ```
+   [root@ovnmaster kube-ovn-new]# kubectl get crd | grep egress
+   clusteregressrules.kubeovn.io     2021-10-12T07:13:29Z
+   namespaceegressrules.kubeovn.io   2021-10-12T07:13:29Z
+   serviceegressrules.kubeovn.io     2021-10-12T07:13:29Z
+   ```
+
+   ```
+   [root@ovnmaster kube-ovn-new]# kubectl get sa -A | grep ces
+   kube-system       ces-controller                       1         42d
+   ```
+
+   ```
+   [root@ovnmaster kube-ovn-new]# kubectl get clusterrolebindings -A | grep ces
+   ces-controller                                         42d
+   ```
+
+   ```
+   [root@ovnmaster kube-ovn-new]# kubectl get cm -A | grep ces
+   kube-system   ces-controller-configmap             2      42d
+   ```
+
+   ```
+   [root@ovnmaster kube-ovn-new]# kubectl get pod -A | grep ces
+   kube-system   ces-controller-745bf7498d-ztb6b                  1/1     Running   0          18d
+   ```
+
+3. If the above installation and verification are correct, the controller is installed successfully.
+
+**Next step:**
+
+Understand `ces-controller-configmap`the parameter configuration (that is, step 4 in the installation script). [Click here](./EN_Configmap setting) .
