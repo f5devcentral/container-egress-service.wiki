@@ -72,6 +72,8 @@ The CES solution supports strong isolation of `network + namespace`. Supports th
 Partial functions will evolve along with version iterations
 ```
 
+
+
 **Next step:**
 
 [Understanding CES installation](./EN_CES Installation)
