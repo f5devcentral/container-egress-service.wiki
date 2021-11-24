@@ -67,5 +67,5 @@
 
 **Next step:**
 
-Understand `ces-controller-configmap`the parameter configuration (that is, step 4 in the installation script). [Click here](./EN_Configmap_setting)
+Understand `ces-controller-configmap`the parameter configuration (that is, step 4 in the installation script). [Click here](./EN_3_Configmap_setting)
 

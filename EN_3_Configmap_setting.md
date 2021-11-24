@@ -123,4 +123,4 @@ metadata:
 
 **Next step** :
 
-[Understand the usage of CES](./EN_CES_Global_policy)
+[Understand the usage of CES](./EN_4_CES_Global_policy)

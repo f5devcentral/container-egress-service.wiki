@@ -164,4 +164,4 @@ Unable to access www.baidu.com:
 
 **Next step:**
 
-[Namespace level strategy](./EN_Namespace_policy)
+[Namespace level strategy](./EN_5_Namespace_policy)
