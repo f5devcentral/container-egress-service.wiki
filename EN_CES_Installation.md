@@ -1,3 +1,5 @@
+### Installation
+
 1. Download the installation script
 
    ```
@@ -24,7 +26,9 @@
 
    `bash install.sh`
 
-## verify
+
+
+## Verify
 
 1. Confirm that there are no errors during the execution of the script.
 
