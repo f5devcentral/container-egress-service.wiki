@@ -1,6 +1,6 @@
 ### Demo 1: Global policy for cluster
 
-English subtile: https://www.youtube.com/watch?v=Of0L147GyoM
+English subtitle: https://www.youtube.com/watch?v=Of0L147GyoM
 
 Chinese version: coming soon
 
