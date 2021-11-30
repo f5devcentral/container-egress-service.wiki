@@ -2,7 +2,7 @@ The main function of the configmap is to set the operating parameters of the CES
 
 The following will explain the meaning of configuration parameters in in-line:
 
-```
+```yaml
 apiVersion: v1
 data:
   ces-conf.yaml: |-
@@ -20,8 +20,11 @@ data:
     ##Set the irule name that for bandwidth limit.
     ##Log pool setting, for sending AFM events to outside by using HSL.
     logPool:
-      enableRemoteLog: yes
-      ##if yes, then CES will write related configurations into F5.
+      loggingEnabled: true
+      #this switch is used for if globally enable ACL matching logs. If true, will use below logging template.
+      enableRemoteLog: true
+      ##this switch is for controlling remote log. 
+      ##if true, will send logs to remote log member(which is set by HSL)
       serverAddresses:
         - "1.2.3.4"
       ##External log servers
