@@ -124,6 +124,17 @@ metadata:
 
 
 
+The logical relationship of several switches for logging:
+
+In the CES solution, there are three logging control switches, the above configmap contains two, and each specific rule setting contains a `logging`switch. The effects of different combinations of these three are as follows
+
+| combination                                                 | Effect                                                       |
+| ----------------------------------------------------------- | ------------------------------------------------------------ |
+| loggingEnabled: true enableRemoteLog: false + logging:true  | Log event to local                                           |
+| loggingEnabled: true enableRemoteLog: false + logging:false | will not log event (logging field is disabled in the rule, but vs has correct logging profile attached) |
+| loggingEnabled: true enableRemoteLog: true + logging:false  | will log event (logging field is disabled in the rule, but vs has correct logging profile attached and has remote HSL setting) |
+| loggingEnabled: true enableRemoteLog: true + logging:true   | log event to remote (hsl,logging profile setting will follow the log template that in configmap) AS f5 behavior, this will cause events will not be save into local db if remote hsl pool is down. |
+
 **Next step** :
 
 [Understand the usage of CES](./EN_4_CES_Global_policy)
