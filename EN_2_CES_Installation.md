@@ -3,7 +3,7 @@
 1. Download the installation script
 
    ```
-   wget https://raw.githubusercontent.com/f5devcentral/container-egress-service/main/installation/install.sh	
+   wget https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/dist/install.sh
    ```
 
 2. Edit the `install.sh`script, edit the following variable values according to the actual environment
@@ -18,7 +18,7 @@
    																							# also will be for global policy
    ```
 
-3. In the actual environment deployment, you also need to edit `[Step 4]`the relevant settings in the script . The parameter setting of this part will be introduced in a special chapter.
+3. In the actual environment deployment, you also need to edit `[Step 4]`the relevant settings in the script . The parameter setting of this part will be introduced in a special chapter, [see here](./EN_3_Configmap_setting).
 
    However, if you only do a function evaluation, you can keep the installation script as it is.
 
