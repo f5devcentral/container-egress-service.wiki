@@ -1,5 +1,5 @@
 ```
-More coming soon with code and demo.
+We have released the v0.5.0 version on Dec 1 2021. Check github release page for detail.
 ```
 
 CES is a solution. It is used to help users better manage the outgoing traffic of k8s pod/container. It solves the challenge of outgoing traffic policy control in high dynamic IP scenarios in k8s native way, and provides a wealth of outgoing control capability. And through the hierarchical design, it solves the multi-role coordination problem among enterprise security, network, platform, and application operation departments.
