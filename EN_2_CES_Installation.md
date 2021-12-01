@@ -65,6 +65,32 @@
 
 
 
+## Debug
+
+   Set debug parameter  `v`  in the controller deployment to turn on logging debug level, for example:
+
+          command:
+            - /ces-controller
+            - --bigip-url=$BIGIP_URL
+            - --bigip-insecure=$BIGIP_INSECURE
+            - --bigip-creds-dir=/ces/bigip-creds
+            - --bigip-conf-dir=/ces
+            - --v=3
+
+
+
+## Uninstall
+
+Run below script:
+
+```
+https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/dist/install.sh
+```
+
+
+
+
+
 **Next step:**
 
 Understand `ces-controller-configmap`the parameter configuration (that is, step 4 in the installation script). [Click here](./EN_3_Configmap_setting)
