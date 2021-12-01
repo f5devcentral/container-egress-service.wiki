@@ -84,7 +84,7 @@
 Run below script:
 
 ```
-https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/dist/install.sh
+https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/dist/uninstall.sh
 ```
 
 
