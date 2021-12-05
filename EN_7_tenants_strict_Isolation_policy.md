@@ -187,4 +187,4 @@ Content-Type: text/html
 
 **Next step**
 
-[Watch demo video](https://github.com/f5devcentral/container-egress-service/wiki/Demo)
+[Watch demo videos](https://github.com/f5devcentral/container-egress-service/wiki/Demo)

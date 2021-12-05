@@ -123,3 +123,9 @@ NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
 Server: cloudflare
 CF-RAY: 6b6073312a0d809b-NRT
 ```
+
+
+
+**Next Step**
+
+[Tenants strict isolation mode](./EN_7_tenants_strict_Isolation_policy)
