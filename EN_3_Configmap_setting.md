@@ -135,6 +135,18 @@ In the CES solution, there are three logging control switches, the above configm
 | loggingEnabled: true enableRemoteLog: true + logging:false  | will log event (logging field is disabled in the rule, but vs has correct logging profile attached and has remote HSL setting) |
 | loggingEnabled: true enableRemoteLog: true + logging:true   | log event to remote (hsl,logging profile setting will follow the log template that in configmap) AS f5 behavior, this will cause events will not be save into local db if remote hsl pool is down. |
 
+
+
+**Attention**
+
+Wait the below log from the controller, after you changing the CES configmap. Usually this need 1-2 minutes. Make sure the controller get new configuration before handling other new rules.
+
+```
+init.go:30] file[ces-conf.yaml] has been modified, configuration reinitialization !
+```
+
+
+
 **Next step** :
 
 [Understand the usage of CES](./EN_4_CES_Global_policy)
