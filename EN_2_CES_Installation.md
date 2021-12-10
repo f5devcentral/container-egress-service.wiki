@@ -89,6 +89,11 @@ https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/d
 
 
 
+##  F5 Prerequisites
+
+1. BIG-IP need have AFM license, and being provisioned
+2. Need install AS3, for how to install AS3 into bigip, [check here](https://clouddocs.f5.com/products/extensions/f5-appsvcs-extension/latest/)
+
 
 
 **Next step:**
