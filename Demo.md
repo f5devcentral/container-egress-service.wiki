@@ -8,7 +8,7 @@ Chinese version: [B站视频](https://www.bilibili.com/video/BV1BR4y1478S?share_
 
 ### Demo2: Namespaces Policy
 
-English subtitle: Coming soon
+English subtitle: https://youtu.be/DyUc0cBY9VM
 
 Chinese version: [B站视频](https://www.bilibili.com/video/BV1sL41177xd?share_source=copy_web)
 
