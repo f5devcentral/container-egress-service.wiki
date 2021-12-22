@@ -18,6 +18,17 @@
    																							# also will be for global policy
    ```
 
+3. Also, change the F5 gateway IP in the `install.sh` ,find below, change the ip to yours, allow multi IP
+
+   ```
+           gwPool:
+             serverAddresses:
+               - "10.5.0.254"
+               - "10.6.0.254"
+   ```
+
+   
+
 3. In the actual environment deployment, you also need to edit `[Step 4]`the relevant settings in the script . The parameter setting of this part will be introduced in a special chapter, [see here](./EN_3_Configmap_setting).
 
    However, if you only do a function evaluation, you can keep the installation script as it is.
