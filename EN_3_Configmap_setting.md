@@ -99,7 +99,20 @@ data:
       - name: "Common"
         namespaces: "default,kube-system,ns-600,ns-700"
         virtualService:
+          ##This template is for vs setting, leave blank means use default template
+          ##Set the template will overwrite the below virtualaddress sinc the template include vs ip
           template: ''
+          virtualAddresses:
+            ## this is for vsIP
+            virtualAddress: "0.0.0.0"
+            ## this is for virtualaddress setting, you can control icmp or ap
+            ## optional, CES inlcude default setting
+            icmpEcho: "disable"
+            ## optional， CES include default setting
+            arpEnabled: false
+            ## if you want to set more for virtual address, then use template. this will overwrite the above
+            ## icmp and arp setting
+            template: ''
         gwPool:
           serverAddresses:
             - "172.16.10.254"
@@ -121,6 +134,10 @@ metadata:
   name: ces-controller-configmap
   namespace: kube-system
 ```
+
+
+
+Checking https://github.com/f5devcentral/container-egress-service/blob/master/doc/zh_cn.md for more configmap setting example.
 
 
 
