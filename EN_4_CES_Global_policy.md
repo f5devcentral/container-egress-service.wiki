@@ -8,6 +8,11 @@ This policy scenario is used to control the egress traffic of the entire k8s clu
 
 1. First create the target service to be accessed. The service needs to be located under the namespace where the CES control is running. Support IP, domain name, protocol combination, support any protocol only IP:
 
+   > Note： If you would like to use FQDN in the externalservice, then pls config the FQDN resolver first in F5. You need 
+   >
+   > 1. Create DNS resolver in F5--Network-DNS Resolvers
+   > 2. Reference the above DNS resolver in the F5--Security--Network Firewall options
+
    ```
    kind: ExternalService
    apiVersion: kubeovn.io/v1alpha1
