@@ -107,6 +107,22 @@ https://raw.githubusercontent.com/f5devcentral/container-egress-service/master/d
 
 
 
+## Networking
+
+Different CNI has different connect method to F5. In general, Egress traffic neet go through F5 and keep the real source IP. For detail pls consult F5 engineers.
+
+
+
+## AS3 MGMT plane optimization
+
+You need give extra memory for AS3, pls check below documents:
+
+https://support.f5.com/csp/article/K26427018 （how）
+
+https://support.f5.com/csp/article/K30042148 （limitation）
+
+
+
 **Next step:**
 
 Understand `ces-controller-configmap`the parameter configuration (that is, step 4 in the installation script). [Click here](./EN_3_Configmap_setting)
