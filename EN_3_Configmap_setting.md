@@ -18,15 +18,18 @@ data:
       - bwc-1mbps-irule
       - bwc-2mbps-irule
     ##Set the irule name that for bandwidth limit.
-    ##Log pool setting, for sending AFM events to outside by using HSL.
+    ##Log pool setting, for se	nding AFM events to outside by using HSL.
     logPool:
       loggingEnabled: true
       #this switch is used for if globally enable ACL matching logs. If true, will use below logging template.
       enableRemoteLog: true
       ##this switch is for controlling remote log. 
       ##if true, will send logs to remote log member(which is set by HSL)
+      healthmonitor: gateway_icmp
+      ## the health monitor support one of tcp, udp, gateway_icmp
       serverAddresses:
-        - "1.2.3.4"
+        - "1.2.3.4:514"
+        - "2.2.2.2:1514"
       ##External log servers
       ##below template is the HSL related AS3 configurations. F5 administrator should be consulted for detail.
       template: '{
