@@ -15,7 +15,7 @@ Chinese version: [B站视频](https://www.bilibili.com/video/BV1sL41177xd?share_
 
 ### Demo3: K8s service level Policy
 
-English subtitle: Coming soon
+English subtitle: https://youtu.be/CDjZZYgT_TA
 
 Chinese version: [B站视频](https://www.bilibili.com/video/BV1Ug411A78e?share_source=copy_web)
 
