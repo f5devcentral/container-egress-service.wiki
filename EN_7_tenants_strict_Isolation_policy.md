@@ -187,4 +187,4 @@ Content-Type: text/html
 
 **Next step**
 
-[Watch demo videos](https://github.com/f5devcentral/container-egress-service/wiki/Demo)
+[BIG-IP  HA support](https://github.com/f5devcentral/container-egress-service/wiki/EN_8_BIG-IP_HA_Support)
