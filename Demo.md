@@ -23,7 +23,7 @@ Chinese version: [B站视频](https://www.bilibili.com/video/BV1Ug411A78e?share_
 
 ### Demo4: Networking isolation(route domain mode)
 
-English subtile: Coming soon
+English subtile: https://youtu.be/fimPhEvoIWE
 
 Chinese version: [B站视频](https://www.bilibili.com/video/BV1RL41177h1?share_source=copy_web)
 
